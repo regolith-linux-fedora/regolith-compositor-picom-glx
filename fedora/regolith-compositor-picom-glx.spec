@@ -14,6 +14,7 @@ BuildRequires:  make
 Requires:       picom
 Requires:       procps-ng
 Provides:       regolith-compositor
+Conflicts:      regolith-compositor
 
 %description
 Default configuration for Regolith compositor using picom compositor
